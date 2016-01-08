@@ -32,3 +32,6 @@ For PDF there is a class ExportPdfiTextSharp4
 using ExporterObjects;  
 using ExportImplementation;       
 )
+
+# Method 4 - factory
+Run the tests in order to see exports
