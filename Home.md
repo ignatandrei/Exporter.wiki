@@ -13,5 +13,9 @@ Demo online at <http://exporter.azurewebsites.net/> - export from CSV or JSON to
 For C# code please see <https://github.com/ignatandrei/Exporter/wiki/C%23-code>  
 
 Soon 
-*demo with JSON
-*demo customizing templates
+*demo with JSON  
+*demo customizing templates  
+
+You can also buy me a beer by donating at 
+
+[PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=ignatandrei@yahoo.com&item_name=Exporter&item_number=GitHub)
