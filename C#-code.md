@@ -1,6 +1,6 @@
-# Demo C##
+# Demo C\#
 ## Method 1:
-You can download the project from https://github.com/ignatandrei/Exporter and execute ExporterConsole ( right click in Solution Explorer, set as startup project)
+You can download the project from <https://github.com/ignatandrei/Exporter> and execute ExporterConsole ( right click in Solution Explorer, set as startup project)
 
 # Method 2 - class 
 
