@@ -4,51 +4,14 @@ Data could come from C# classes or JSON data
 
 [![Build status](https://ci.appveyor.com/api/projects/status/w4w6k0kxu2cide0m/branch/master?svg=true)](https://ci.appveyor.com/project/ignatandrei/exporter/branch/master)
 
+<p><a href="https://www.nuget.org/packages/ExporterWordExcelPDF/"><img src="https://img.shields.io/nuget/v/ExporterWordExcelPDF.svg"></img></a></p>
 
-Usage:
+Nuget Package at <https://www.nuget.org/packages/ExporterWordExcelPDF>  
 
-var p = new Person { Name = "andrei", WebSite = "http://msprogrammer.serviciipeweb.ro/" , CV = "http://serviciipeweb.ro/iafblog/content/binary/cv.doc" };
+Demo online at <http://exporter.azurewebsites.net/> - export from CSV or JSON to Word/Excel/PDF
 
-            Export<Person> export = new ExportHtml<Person>();
-            var data = export.ExportResult(new List<Person>() { p });            
-            File.WriteAllBytes("a.html",data);
-            Process.Start("a.html");
+For C# code please see <https://github.com/ignatandrei/Exporter/wiki/C%23-code>  
 
-            export=new ExportExcel2007<Person>();
-            data = export.ExportResult(new List<Person>() { p });
-            File.WriteAllBytes("a.xlsx", data);
-            Process.Start("a.xlsx");
-
-
-            export = new ExportWord2007<Person>();
-            data = export.ExportResult(new List<Person>() { p });
-            File.WriteAllBytes("a.docx", data);
-            Process.Start("a.docx");
-
-
-            export = new ExportPdfiTextSharp4<Person>();
-            data = export.ExportResult(new List<Person>() { p });
-            File.WriteAllBytes("a.pdf", data);
-            Process.Start("a.pdf");
-//using factory
-
-            data = ExportFactory.ExportData(new List<Person>() {p}, ExportToFormat.Excel2007);
-            File.WriteAllBytes("b.xlsx", data);
-            Process.Start("b.xlsx");
-
-
- //export from JSON
-
-            string dataJson = @"[
-    { 'Name':'Andrei Ignat', 
-        'WebSite':'http://msprogrammer.serviciipeweb.ro/',
-        'CV':'http://serviciipeweb.ro/iafblog/content/binary/cv.doc'        
-    },{ 'Name':'Andrei Ignat', 
-        'WebSite':'http://msprogrammer.serviciipeweb.ro/',
-        'CV':'http://serviciipeweb.ro/iafblog/content/binary/cv.doc'        
-    }
-]";
-
-            data= ExportFactory.ExportDataJson(dataJson, ExportToFormat.Excel2007);
-            File.WriteAllBytes("b1.xlsx", data);
-            Process.Start("b1.xlsx");
+Soon 
+*demo with JSON
+*demo customizing templates
