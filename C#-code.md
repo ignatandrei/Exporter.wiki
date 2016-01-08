@@ -15,7 +15,7 @@ The code is simple
 
 (Do not forget      
 using ExporterObjects;
-using ExportImplementation;
+using ExportImplementation;  
 )
 
 For Word2007 there is a class ExportWord2007  
@@ -30,5 +30,5 @@ For PDF there is a class ExportPdfiTextSharp4
 
 (Do not forget   
 using ExporterObjects;  
-using ExportImplementation;  
+using ExportImplementation;       
 )
