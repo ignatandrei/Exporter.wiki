@@ -1,0 +1,1 @@
+If you think that you can improve the application, please feel free to contribute or add suggestions/features/bugs
