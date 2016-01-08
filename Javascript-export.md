@@ -1,9 +1,10 @@
 Code:
+Code:
 
-    <!-- be sure to include jquery -->;
-        &lt;a href="#" onclick="return ExportJSON();"&gt;Export JSON&lt;/a&gt;&lt;/p&gt;
-    &lt;/div&gt;
-    &lt;script&gt;
+    <!-- be sure to include jquery -->
+        <a href="#" onclick="return ExportJSON();">Export JSON</a></p>
+    </div>
+    <script>
         function ExportJSON(){
     //this is your array with data
          var arr=[];
@@ -55,4 +56,4 @@ Code:
                 });
         }
         
-    &lt;/script&gt;
+    </script>
