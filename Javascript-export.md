@@ -1,23 +1,24 @@
 Code:
-<!-- be sure to include jquery -->
-    <a href="#" onclick="return ExportJSON();">Export JSON</a></p>
-</div>
-    <script>
+
+    &lt;!-- be sure to include jquery --&gt;
+        &lt;a href="#" onclick="return ExportJSON();"&gt;Export JSON&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;script&gt;
         function ExportJSON(){
-//this is your array with data
+    //this is your array with data
          var arr=[];
          arr.push({ 'Name':'Andrei Ignat','WebSite':'http://msprogrammer.serviciipeweb.ro/','CV':'http://serviciipeweb.ro/iafblog/content/binary/cv.doc'});
          arr.push({ 'Name':'Your name','WebSite':'http://yoursite','CV':'cv.doc' });
-//we will stringify
+    //we will stringify
           var data = JSON.stringify(arr);
           var id=5;//5=xlsx, 4=docx, 3 = pdf
             var urlData='http://exporter.azurewebsites.net/api/export/ExportFromJSON/' + id;
-//and export            
+    //and export            
             Export(urlData, id, data);
             return false;
          
         }
-//extension of the file
+    //extension of the file
         function findExtension(id) {
             switch (id) {
                 case 5:
@@ -30,12 +31,12 @@ Code:
                     return "notKnown" + id;
             }
         }
-//step 1: POST data, obtain unique id for the export document
-//step 2: obtain file from the unique id
+    //step 1: POST data, obtain unique id for the export document
+    //step 2: obtain file from the unique id
         function Export(urlExport,id, data) {
             var ext = findExtension(id);
 
-//step 1
+    //step 1 - post data
             $.ajax({
                 type: "POST",
                 url: urlExport,
@@ -44,7 +45,7 @@ Code:
                 contentType: "application/json; charset=utf-8"
             })
                 .done(function(result) {
-//step 2 - obtain file
+    //step 2 - obtain file
                     var urlDownload = 'http://exporter.azurewebsites.net/api/export/GetFile/' + result;
                     urlDownload += "?fileName=andrei&extension="+ext;
                     window.location=urlDownload;
@@ -54,4 +55,4 @@ Code:
                 });
         }
         
-    </script>
+    &lt;/script&gt;
