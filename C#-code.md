@@ -13,7 +13,7 @@ The code is simple
     File.WriteAllBytes("a.xlsx", data);
     Process.Start("a.xlsx");
 
-(Do not forget 
+(Do not forget      
 using ExporterObjects;
 using ExportImplementation;
 )
@@ -28,7 +28,7 @@ For PDF there is a class ExportPdfiTextSharp4
     File.WriteAllBytes("a.xlsx", data);
     Process.Start("a.xlsx");
 
-(Do not forget 
+(Do not forget   
 using ExporterObjects;  
 using ExportImplementation;  
 )
