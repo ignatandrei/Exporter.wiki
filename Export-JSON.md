@@ -11,3 +11,5 @@ Code:
         }
     ]";
     var data = ExportFactory.ExportDataJson(data, ExportToFormat.Excel2007);
+    File.WriteAllBytes("a.xlsx", data);
+    Process.Start("a.xlsx");
