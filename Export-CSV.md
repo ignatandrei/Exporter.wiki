@@ -1,7 +1,9 @@
 Code:
-var data = new List<string>();
-                data.Add("Name,WebSite,CV");
-                data.Add("Andrei Ignat,http://msprogrammer.serviciipeweb.ro/,http://serviciipeweb.ro/iafblog/content/binary/cv.doc");
-                data.Add("Andrei Ignat,http://msprogrammer.serviciipeweb.ro/,http://serviciipeweb.ro/iafblog/content/binary/cv.doc");
+    var arrCSV= new List<string>();
+    arrCSV.Add("Name,WebSite,CV");
+    arrCSV.Add("Andrei Ignat,http://msprogrammer.serviciipeweb.ro/,http://serviciipeweb.ro/iafblog/content/binary/cv.doc");
+    arrCSV.Add("Andrei Ignat,http://msprogrammer.serviciipeweb.ro/,http://serviciipeweb.ro/iafblog/content/binary/cv.doc");
 
-                var byte2 = ExportFactory.ExportDataCsv(data.ToArray(), ExportToFormat.Excel2007);
+    var data = ExportFactory.ExportDataCsv(data.ToArray(), ExportToFormat.Excel2007);
+    File.WriteAllBytes("a.xlsx", data);
+    Process.Start("a.xlsx");
