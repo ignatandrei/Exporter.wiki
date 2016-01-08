@@ -33,5 +33,9 @@ using ExporterObjects;
 using ExportImplementation;       
 )
 
-# Method 4 - factory
+# Method 5 - tests
 Run the tests in order to see exports
+
+#Method 6 - WebAPI
+POST your list to <http://exporter.azurewebsites.net/Help>
+Soon will come a tutorial with this.
