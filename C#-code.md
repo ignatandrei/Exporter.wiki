@@ -18,8 +18,8 @@ using ExporterObjects;
 using ExportImplementation;
 )
 
-For Word2007 there is a class ExportWord2007
-For PDF there is a class ExportPdfiTextSharp4 
+For Word2007 there is a class ExportWord2007  
+For PDF there is a class ExportPdfiTextSharp4   
 
 
 # Method 3 - factory
@@ -29,6 +29,6 @@ For PDF there is a class ExportPdfiTextSharp4
     Process.Start("a.xlsx");
 
 (Do not forget 
-using ExporterObjects;
-using ExportImplementation;
+using ExporterObjects;  
+using ExportImplementation;  
 )
