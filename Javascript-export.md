@@ -1,6 +1,6 @@
 Code:
 
-    &lt;!-- be sure to include jquery --&gt;
+    <!-- be sure to include jquery -->;
         &lt;a href="#" onclick="return ExportJSON();"&gt;Export JSON&lt;/a&gt;&lt;/p&gt;
     &lt;/div&gt;
     &lt;script&gt;
