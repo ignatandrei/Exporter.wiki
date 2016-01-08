@@ -1,8 +1,8 @@
 
-# Method 1:
+# Method 1 - project in GitHub
 You can download the project from <https://github.com/ignatandrei/Exporter> and execute ExporterConsole ( right click in Solution Explorer, set as startup project)
 
-# Method 2 - class 
+# Method 2 - class for each export
 
 Imagine that you have a class Person and you have a List of persons to export in Excel 2007.
 The code is simple
@@ -17,6 +17,9 @@ The code is simple
 using ExporterObjects;
 using ExportImplementation;
 )
+
+For Word2007 there is a class ExportWord2007
+For PDF there is a class ExportPdfiTextSharp4 
 
 
 # Method 3 - factory
