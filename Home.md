@@ -11,11 +11,9 @@ Nuget Package at <https://www.nuget.org/packages/ExporterWordExcelPDF>
 Demo online at <http://exporter.azurewebsites.net/> - export from CSV or JSON to Word/Excel/PDF
 
 For C# code please see <https://github.com/ignatandrei/Exporter/wiki/C%23-code>  
+For Javascript code please see <https://github.com/ignatandrei/Exporter/wiki/Export-JSON-with-Javascript>
 
-Soon 
-*demo with JSON  
-*demo customizing templates  
 
-You can also buy me a beer by donating at 
+Soon demo customizing templates  
 
-[PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=ignatandrei@yahoo.com&item_name=Exporter&item_number=GitHub)
+You can also buy me a beer by donating at [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=ignatandrei@yahoo.com&item_name=Exporter&item_number=GitHub)
