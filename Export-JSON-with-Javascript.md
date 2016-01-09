@@ -1,6 +1,6 @@
-Code:
-
-
+#Code 
+I have made code with Jquery, but you can do with the Ajax framework of your choice
+```js
     <!-- be sure to include jquery -->
         <a href="#" onclick="return ExportJSON();">Export JSON</a></p>
     </div>
@@ -57,3 +57,5 @@ Code:
         }
         
     </script>
+
+```
