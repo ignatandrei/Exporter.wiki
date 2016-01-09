@@ -38,7 +38,10 @@ Then you can modify and add whatever you want to them.Next step is to add them b
 ```
 ##Example
 If you open the ExporterConsole from the github source, you will see how I can add an Number to the default template.
-The modification were:
+This is to number the items to export( 1,2,3 and so on)
+The modification are:
+
+
 file : Excel2007Header.txt
 ```xml
     <!-- begin added -->
