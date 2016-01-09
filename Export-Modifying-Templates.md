@@ -1,8 +1,12 @@
 #Customizing templates to export
 
 ##Templates definition
+
 By default Exporter have his set of templates to export. 
+
 There are 3 templates:
+
+
 1 ExportItem - this is a template for generate text for a single instance of an object from your list/csv/datatable/json
 For a List<Person> it is a template for a Person
 
