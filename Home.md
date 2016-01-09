@@ -24,7 +24,7 @@ If what you have is a JSON string , the code to export is here: <https://github.
 
 For Javascript code please see <https://github.com/ignatandrei/Exporter/wiki/Export-JSON-with-Javascript>
 
-If you want to customize the templates to be more beautifool , please see <https://github.com/ignatandrei/Exporter/wiki/Export-Modifying-Templates> ( and then send to me back your template ;-) )
+If you want to customize how to export, please see <https://github.com/ignatandrei/Exporter/wiki/Export-Modifying-Templates> ( and then send to me back your template ;-) )
 
 
 You can also buy me a beer by donating at [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=ignatandrei@yahoo.com&item_name=Exporter&item_number=GitHub)
