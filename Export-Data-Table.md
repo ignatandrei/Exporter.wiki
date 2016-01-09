@@ -1,5 +1,5 @@
-Code:
-
+#Code:
+```csharp
         var dt = new DataTable("andrei");
         dt.Columns.Add(new DataColumn("ID", typeof(int)));
         dt.Columns.Add(new DataColumn("Data", typeof(string)));
@@ -10,3 +10,4 @@ Code:
         var data = ExportFactory.ExportDataFromDataTable(dt, ExportToFormat.Excel2007);
         File.WriteAllBytes("a.xlsx", data);
         Process.Start("a.xlsx");
+```
