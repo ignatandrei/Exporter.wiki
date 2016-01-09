@@ -1,6 +1,6 @@
 #Code:
 ```csharp
-    string data = @"[
+    string json= @"[
         { 'Name':'Andrei Ignat', 
             'WebSite':'http://msprogrammer.serviciipeweb.ro/',
             'CV':'http://serviciipeweb.ro/iafblog/content/binary/cv.doc'        
@@ -10,7 +10,7 @@
             'CV':'cv.doc'        
         }
     ]";
-    var data = ExportFactory.ExportDataJson(data, ExportToFormat.Excel2007);
+    var data = ExportFactory.ExportDataJson(json, ExportToFormat.Excel2007);
     File.WriteAllBytes("a.xlsx", data);
     Process.Start("a.xlsx");
 ```
