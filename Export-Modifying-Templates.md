@@ -74,3 +74,7 @@ file:Excel2007Collection.txt
    @Include(Model.NameOfT+"Excel2007Item",item);
 } 
 ```
+
+##Final note
+If you have a beautiful template , please send back to me - I have email on yahoo, on my name: ignatandrei.
+Thank you ;-)
