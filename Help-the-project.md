@@ -2,7 +2,7 @@ If you think that you can improve the application, please feel free to contribut
 
 1. I need putting a free license ( iTextSharp is LGPL , Razor and others are free ) 
 2. I need also new beautiful templates to export ( now are pretty basic)
-
+3. Calling the WebAPI from <http://exporter.azurewebsites.net/> with C#/Java/Other languages ( for JavaScript is already done: <https://github.com/ignatandrei/Exporter/wiki/Export-JSON-with-Javascript> )
 You can wrote directly to me at the email hosted at yahoo on name ignatandrei.    
 
 You can also buy me a beer by donating at 
