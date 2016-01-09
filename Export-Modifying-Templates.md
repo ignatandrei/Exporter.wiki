@@ -3,13 +3,13 @@
 ##Templates definition
 By default Exporter have his set of templates to export. 
 There are 3 templates:
-1. ExportItem - this is a template for generate text for a single instance of an object from your list/csv/datatable/json
+1 ExportItem - this is a template for generate text for a single instance of an object from your list/csv/datatable/json
 For a List<Person> it is a template for a Person
 
-2. ExportHeader - this is a template for generate text for a header of you list/csv/datatable/json
+2 ExportHeader - this is a template for generate text for a header of you list/csv/datatable/json
 For a List<Person> it is a template for properties of the Person - FirstName, LastName ...
 
-3.ExportCollection - this is the main template . It shows the whole file - e.g. the template for the PDF file
+3 ExportCollection - this is the main template . It shows the whole file - e.g. the template for the PDF file
 
 ##Templates customization
 First, you must export the templates to see them to customize:
@@ -20,7 +20,7 @@ First, you must export the templates to see them to customize:
     File.WriteAllText("Excel2007Collection.txt", export.ExportCollection);
 ```
 Then you can modify and add whatever you want to them.Next step is to add them back
-
+```csharp
     export = new ExportExcel2007<Person>();
     File.WriteAllText("Excel2007Header.txt",export.ExportHeader);
     File.WriteAllText("Excel2007Item.txt", export.ExportItem);
@@ -31,11 +31,11 @@ Then you can modify and add whatever you want to them.Next step is to add them b
     data = export.ExportResult(new List<Person>() { p });
     File.WriteAllBytes("WithId.xlsx", data);
     Process.Start("WithId.xlsx");
-
+```
 ##Example
 If you open the ExporterConsole from the github source, you will see how I can add an Number to the default template.
 The modification were:
-Excel2007Header.txt
+file : Excel2007Header.txt
 ```xml
     <!-- begin added -->
     <c t='inlineStr'>
@@ -45,4 +45,25 @@ Excel2007Header.txt
             </c>
     <!-- end added -->
 ```
-
+file: Excel2007Item.txt
+```xml
+<!-- begin added -->
+	<c t='inlineStr'>
+                <is>
+                    <t>@ViewBag.NrItem 
+                    </t>
+                </is>
+    </c>
+	<!-- end added -->
+```
+file:Excel2007Collection.txt
+```aspx
+@{
+	//added number 
+	int nrItem=0;
+}
+@foreach(var item in Model.Data){
+   ViewBag.NrItem = ++nrItem;
+   @Include(Model.NameOfT+"Excel2007Item",item);
+} 
+```
