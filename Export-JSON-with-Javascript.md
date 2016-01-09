@@ -1,4 +1,4 @@
-#Javascript Code:
+Code:
 
 
     <!-- be sure to include jquery -->
@@ -57,19 +57,3 @@
         }
         
     </script>
-#C\# Code:
-
-    string dataJson = @"[
-        { 'Name':'Andrei Ignat', 
-            'WebSite':'http://msprogrammer.serviciipeweb.ro/',
-            'CV':'http://serviciipeweb.ro/iafblog/content/binary/cv.doc'        
-        },
-        { 'Name':'Your Name', 
-            'WebSite':'your website',
-            'CV':'cv.doc'        
-        }
-    ]";
-
-                data= ExportFactory.ExportDataJson(dataJson, ExportToFormat.Excel2007);
-                File.WriteAllBytes("bJson.xlsx", data);
-                Process.Start("bJson.xlsx");
