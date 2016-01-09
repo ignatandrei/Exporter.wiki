@@ -13,12 +13,12 @@ For a List<Person> it is a template for properties of the Person - FirstName, La
 
 ##Templates customization
 First, you must export the templates to see them to customize:
-
+```csharp
     var export = new ExportExcel2007<Person>();
     File.WriteAllText("Excel2007Header.txt",export.ExportHeader);
     File.WriteAllText("Excel2007Item.txt", export.ExportItem);
     File.WriteAllText("Excel2007Collection.txt", export.ExportCollection);
-
+```csharp
 Then you can modify and add whatever you want to them.Next step is to add them back
 
     export = new ExportExcel2007<Person>();
@@ -36,6 +36,7 @@ Then you can modify and add whatever you want to them.Next step is to add them b
 If you open the ExporterConsole from the github source, you will see how I can add an Number to the default template.
 The modification were:
 Excel2007Header.txt
+```xml
     <!-- begin added -->
     <c t='inlineStr'>
                 <is>
@@ -43,5 +44,5 @@ Excel2007Header.txt
                 </is>
             </c>
     <!-- end added -->
-
+```xml
 
