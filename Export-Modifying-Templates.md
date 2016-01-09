@@ -70,7 +70,7 @@ file:Excel2007Collection.txt
 	int nrItem=0;
 }
 @foreach(var item in Model.Data){
-   ViewBag.NrItem = ++nrItem;
+   ViewBag.NrItem = ++nrItem;  //this  is new
    @Include(Model.NameOfT+"Excel2007Item",item);
 } 
 ```
