@@ -1,6 +1,7 @@
 If you think that you can improve the application, please feel free to contribute or add suggestions/features/bugs at <https://github.com/ignatandrei/Exporter/issues>  
 
-I need putting a free license ( iTextSharp is LGPL , Razor and others are free )  
+1. I need putting a free license ( iTextSharp is LGPL , Razor and others are free ) 
+2. I need also new beautiful templates to export ( now are pretty basic)
 
 You can wrote directly to me at the email hosted at yahoo on name ignatandrei.    
 
