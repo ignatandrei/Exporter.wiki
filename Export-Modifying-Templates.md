@@ -18,7 +18,7 @@ First, you must export the templates to see them to customize:
     File.WriteAllText("Excel2007Header.txt",export.ExportHeader);
     File.WriteAllText("Excel2007Item.txt", export.ExportItem);
     File.WriteAllText("Excel2007Collection.txt", export.ExportCollection);
-```csharp
+```
 Then you can modify and add whatever you want to them.Next step is to add them back
 
     export = new ExportExcel2007<Person>();
@@ -44,5 +44,5 @@ Excel2007Header.txt
                 </is>
             </c>
     <!-- end added -->
-```xml
+```
 
