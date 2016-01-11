@@ -10,6 +10,8 @@ Nuget Package at <https://www.nuget.org/packages/ExporterWordExcelPDF>
 
 Demo online at <http://exporter.azurewebsites.net/> - export from CSV or JSON to Word/Excel/PDF
 
+Video tutorial at [YouTube](https://www.youtube.com/playlist?list=PL4aSKgR4yk4MqsH5M-f1f5YLVG-nwr4FG)
+
 For C# code:
 
 If what you have is a DataTable, the code to export is here: <https://github.com/ignatandrei/Exporter/wiki/Export-Data-Table>
