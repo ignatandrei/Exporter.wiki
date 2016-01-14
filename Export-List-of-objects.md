@@ -1,4 +1,4 @@
-Video tutorial at <https://youtu.be/HmQdhrgS9gE> 
+Video tutorial at [YouTube Export list of objects](https://youtu.be/HmQdhrgS9gE)
 
 # Method 1 - project in GitHub
 You can download the project from <https://github.com/ignatandrei/Exporter> and execute ExporterConsole ( right click in Solution Explorer, set as startup project)
