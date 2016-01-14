@@ -43,9 +43,8 @@ using ExportImplementation;
 Run the tests in order to see exports
 
 #Method 6 - WebAPI
-
 POST your list to <http://exporter.azurewebsites.net/Help>
-Soon will come a tutorial with this for C#
+But there are not the other methods much easy to reproduce?
 
 
 
