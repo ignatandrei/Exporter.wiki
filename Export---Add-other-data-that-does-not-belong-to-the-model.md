@@ -1,6 +1,10 @@
 Every Export function has a params KeyValuePair<string, object>
-Here we add the created date into HTML
 
+
+Here we add the created date into HTML
+```csharp
+new KeyValuePair<string, object>("DateCreated",date));
+```
 #Code
 ```csharp
 
