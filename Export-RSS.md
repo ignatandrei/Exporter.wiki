@@ -1,6 +1,6 @@
 #Code:
 ```csharp
- // see TestCorrectRSS()
+ // see TestCorrectRSS() test function in TestFactory
                 var data=ExportFactory.ExportDataRSS("http://msprogrammer.serviciipeweb.ro/feed/", ExportToFormat.Excel2003XML);
                 var str=Encoding.Unicode.GetString(data);
                 File.WriteAllText("a.xls", str);
