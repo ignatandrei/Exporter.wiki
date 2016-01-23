@@ -1,3 +1,9 @@
+IDataReader could be a SqlDataReader , OracleDataReader, MySqlDataReader, others - obtain from database or from a table ( see 
+```csharp
+[TestMethod]
+public void TestIDataReader()
+```
+
 #Code:
 ```csharp
 var dataReader = //obtain IDataReader( SqlDataReader , OracleDataReader, MySqlDataReader, others) from database
