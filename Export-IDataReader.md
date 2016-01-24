@@ -3,7 +3,7 @@ IDataReader could be a SqlDataReader , OracleDataReader, MySqlDataReader, others
 [TestMethod]
 public void TestIDataReader()
 ```
-
+Video at <https://youtu.be/kDfNjY1Lfkg>
 #Code:
 ```csharp
 var dataReader = //obtain IDataReader( SqlDataReader , OracleDataReader, MySqlDataReader, others) from database
