@@ -22,9 +22,12 @@ If what you have is a CSV string , the code to export is here: <https://github.c
 
 If what you have is a JSON string , the code to export is here: <https://github.com/ignatandrei/Exporter/wiki/Export-JSON-with-C%23-code>
 
+For RSS please see <https://github.com/ignatandrei/Exporter/wiki/Export-RSS>
 
+For IDataReader(SqlDataReader, OracleDataReader , MySqlDataReader,...) please see <https://github.com/ignatandrei/Exporter/wiki/Export-IDataReader>
 
 For Javascript code please see <https://github.com/ignatandrei/Exporter/wiki/Export-JSON-with-Javascript>
+
 
 If you want to customize how to export, please see <https://github.com/ignatandrei/Exporter/wiki/Export-Modifying-Templates> ( and then send to me back your template ;-) )
 
