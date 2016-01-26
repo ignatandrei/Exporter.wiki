@@ -15,8 +15,7 @@ private static void Advanced_MultipleSheets()
 
             var export = new ExportExcel2007<Person>();
             var data = export.ExportMultipleSheets(new IList[] { list, kvp });
-            if (!writeAndStartFile("multiple.xlsx", data))
-                Console.WriteLine(" !!!!!!!!!!Could not delete multiple.xlsx");           
-
+            File.WriteAllBytes("multiple.xlsx", data);
+            Process.Start("multiple.xlsx");
         }
 ```
