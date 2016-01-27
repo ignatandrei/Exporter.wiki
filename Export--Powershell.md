@@ -1,5 +1,6 @@
-Download powershell folder from source
-run Exporter.ps1 
+Download powershell folder from [source](https://github.com/ignatandrei/Exporter)
+
+Then run Exporter.ps1 
 
 #Code
 ```posh
