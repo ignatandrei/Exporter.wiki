@@ -1,4 +1,5 @@
 #code
+```posh
 var ds=new DataSet();
                 var table = new DataTable("programmers");
                 var idColumn = table.Columns.Add("ID", typeof(int));
@@ -27,3 +28,4 @@ var ds=new DataSet();
 
                 File.WriteAllBytes("multipleDataSet.xlsx", data);
                 Process.Start("multipleDataSet.xlsx");
+```
