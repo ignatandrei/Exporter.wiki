@@ -1,3 +1,9 @@
+#Prerequisites
+The OPML must contain
+```xml
+<outline type="rss" xmlUrl="
+```
+(see above example)
 #Code
 ```csharp
   string opml = @"<?xml version='1.0' encoding='utf-8'?>
