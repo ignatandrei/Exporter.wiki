@@ -1,7 +1,7 @@
 #Prerequisites
 The OPML must contain
 ```xml
-<outline type="rss" xmlUrl="
+<outline type="rss" xmlUrl="...
 ```
 (see above example)
 #Code
