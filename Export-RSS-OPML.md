@@ -1,4 +1,5 @@
 #Code
+```csharp
   string opml = @"<?xml version='1.0' encoding='utf-8'?>
 <opml version='1.0'>
 	<head>
@@ -13,6 +14,7 @@
 </opml> ";
 
                 var data = ExportFactory.ExportOpmlRSS(opml,ExportToFormat.Excel2007);
-                //File.WriteAllBytes("opml.xlsx",data);
-                //Process.Start("opml.xlsx");
-                Assert.IsTrue(data.Length>1000 );
+                File.WriteAllBytes("opml.xlsx",data);
+                Process.Start("opml.xlsx");
+                
+```
