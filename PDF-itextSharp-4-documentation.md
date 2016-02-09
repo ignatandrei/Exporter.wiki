@@ -1,5 +1,6 @@
-<http://stackoverflow.com/questions/7807330/how-to-create-tables-in-a-pdf-document-using-xml-and-itextsharp>
-
+#iTextSharp PDF documentation
+From <http://stackoverflow.com/questions/7807330/how-to-create-tables-in-a-pdf-document-using-xml-and-itextsharp>
+```xml
 <!--
     This DTD can be used to validate the output of XmlWriter.
     XmlWriter is part of the iText library by lowagie.com
@@ -186,3 +187,4 @@
 
 <!ELEMENT newpage EMPTY>
 <!ELEMENT newline EMPTY>
+```
